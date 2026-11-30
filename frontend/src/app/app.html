@@ -1,0 +1,15 @@
+<main class="container">
+  <h1>ai-driven-architecture</h1>
+  <p class="subtitle">Angular UI → Quarkus API</p>
+
+  <button type="button" (click)="sayHello()" [disabled]="loading()">
+    {{ loading() ? 'Calling the API…' : 'Say hello' }}
+  </button>
+
+  @if (message(); as text) {
+    <p class="message">{{ text }}</p>
+  }
+  @if (error(); as text) {
+    <p class="error">{{ text }}</p>
+  }
+</main>

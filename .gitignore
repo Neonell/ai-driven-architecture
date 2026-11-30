@@ -1,0 +1,11 @@
+# Build output
+target/
+dist/
+.quarkus/
+
+# Node / Angular
+node_modules/
+.angular/
+
+# OS
+.DS_Store
